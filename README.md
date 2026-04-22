@@ -89,8 +89,6 @@ This dashboard helps to:
 
 ---
 
-**--> Aditya Maji**
-
 **Aditya Maji**  
 Aspiring Data Analyst  
 Skills: Excel | Power BI | SQL | DAX
